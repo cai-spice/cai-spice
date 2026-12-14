@@ -25,7 +25,8 @@ This report is a solo threat hunt that was triggered by one auditd alert. An ale
 ## 🕯️ Currently Learning 
 
 ✴ ![KQL](https://img.shields.io/badge/KQL-8C1C2B?style=flat-square)  Advanced KQL and detection engineering <br>
-✴ ![Python](https://img.shields.io/badge/Python-8C1C2B?style=flat-square)  Python for security automation <br>
+✴ ![CCNA](https://img.shields.io/badge/CCNA-8C1C2B?style=flat-square) Studying to take the Cisco Certified Network Associate certification <br>
+✴ ![WGU Masters in Cybersecurity](https://img.shields.io/badge/WGU_Masters_Degree-8C1C2B?style=flat-square) Currently working on obtaining a master's degree in cybersecurity<br>
 
 ## 🐦‍⬛ Send a Raven
 
