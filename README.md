@@ -24,7 +24,7 @@
 
 I exposed a deliberately weakened Windows VM running MySQL to the internet for five days and investigated everything that hit it, using Microsoft Defender Advanced Hunting, a custom MySQL audit table and Azure flow logs. All data on the host was dummy data.
 
-[**Read the Write-up →**](https://github.com/cai-spice/REPO-NAME) · [**Full Incident Report →**](https://github.com/cai-spice/REPO-NAME/blob/main/Incident_Report.pdf)
+[**Read the Write-up →**](https://github.com/cai-spice/REPO-NAME) · [**Full Incident Report →**](https://github.com/cai-spice/REPO-NAME/blob/main/IR-2026-1217-01.pdf)
 
 <img src="divider.svg" alt="" width="100%">
 
