@@ -12,6 +12,22 @@
 
 ## ⚔️ Projects
 
+<a href="https://github.com/cai-spice/REPO-NAME">
+  <img src="project-card-azure-honeypot.svg" alt="Project card: Wiped in 47 seconds. Azure honeypot incident response using Microsoft Defender, Microsoft Sentinel and KQL. Under 10 minutes to the first probe, about 5 days dwell time, 0 malware. Controlled honeypot with dummy data." width="100%">
+</a>
+
+![Incident Response](https://img.shields.io/badge/Incident_Response-8C1C2B?style=flat-square)
+![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-5B2A86?style=flat-square)
+![Microsoft Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-5B2A86?style=flat-square)
+![KQL](https://img.shields.io/badge/KQL-5B2A86?style=flat-square)
+![Azure](https://img.shields.io/badge/Azure-5B2A86?style=flat-square)
+
+I exposed a deliberately weakened Windows VM running MySQL to the internet for five days and investigated everything that hit it, using Microsoft Defender Advanced Hunting, a custom MySQL audit table and Azure flow logs. All data on the host was dummy data.
+
+[**Read the Write-up →**](https://github.com/cai-spice/REPO-NAME) · [**Full Incident Report →**](https://github.com/cai-spice/REPO-NAME/blob/main/Incident_Report.pdf)
+
+<img src="divider.svg" alt="" width="100%">
+
 <a href="[[LINK-TO-REPORT]](https://github.com/cai-spice/php2shell-threat-hunt)"> <img src="project-card-health-check(3).svg" alt="The Health Check That Wasn't: a web shell threat hunt using Microsoft Sentinel and KQL. 14 hunt steps, 13 ATT&CK techniques, 9 kill chain phases. Hypothesis confirmed." width="100%"> </a>
 
 ![Threat Hunting](https://img.shields.io/badge/Threat_Hunting-8C1C2B?style=flat-square) ![KQL](https://img.shields.io/badge/KQL-5B2A86?style=flat-square) ![Microsoft Defender](https://img.shields.io/badge/Microsoft_Defender-8C1C2B?style=flat-square) ![MITRE ATT&ck](https://img.shields.io/badge/MITRE_ATT%26CK-5B2A86?style=flat-square) ![Practice Lab](https://img.shields.io/badge/Practice_Lab-8C1C2B?style=flat-square)
